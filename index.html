@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YC Advisor - Y Combinator 创业咨询助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- 顶部导航 -->
+        <header class="header">
+            <div class="logo">
+                <span class="yc-logo">YC</span>
+                <h1>Advisor</h1>
+            </div>
+            <p class="subtitle">基于 Y Combinator 443+ 创业资源的智能咨询助手</p>
+        </header>
+
+        <div class="main-container">
+            <!-- 左侧话题导航 -->
+            <aside class="sidebar-left">
+                <h3>话题分类</h3>
+                <nav class="topic-nav">
+                    <button class="topic-btn active" data-topic="all">全部</button>
+                    <button class="topic-btn" data-topic="idea">💡 创业想法</button>
+                    <button class="topic-btn" data-topic="cofounder">👥 联合创始人</button>
+                    <button class="topic-btn" data-topic="funding">💰 融资</button>
+                    <button class="topic-btn" data-topic="product">🛠️ 产品</button>
+                    <button class="topic-btn" data-topic="growth">📈 增长</button>
+                    <button class="topic-btn" data-topic="hiring">🎯 招聘</button>
+                    <button class="topic-btn" data-topic="mindset">🧠 心态</button>
+                </nav>
+                
+                <div class="quick-questions">
+                    <h4>快速提问</h4>
+                    <button class="quick-btn" data-question="如何找到创业想法？">如何找到创业想法？</button>
+                    <button class="quick-btn" data-question="我需要技术合伙人吗？">我需要技术合伙人吗？</button>
+                    <button class="quick-btn" data-question="什么时候该融资？">什么时候该融资？</button>
+                    <button class="quick-btn" data-question="如何实现产品市场匹配？">如何实现产品市场匹配？</button>
+                </div>
+            </aside>
+
+            <!-- 中间对话区域 -->
+            <main class="chat-container">
+                <div class="messages" id="messages">
+                    <!-- 欢迎消息 -->
+                    <div class="message system">
+                        <div class="message-content">
+                            <p>👋 你好！我是 <strong>YC Advisor</strong>，你的创业咨询助手。</p>
+                            <p>我基于 <strong>Y Combinator</strong> 的 443+ 个精选资源（Paul Graham 的文章、成功创始人访谈、Startup School 讲座等）为你提供建议。</p>
+                            <p>你可以问我任何关于创业的问题，或者点击左侧的快捷问题开始！</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="userInput" 
+                            placeholder="输入你的创业问题...（例如：如何找到创业想法？）"
+                            rows="1"
+                        ></textarea>
+                        <button id="sendBtn" class="send-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9"></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="hint">按 Enter 发送，Shift + Enter 换行</p>
+                </div>
+            </main>
+
+            <!-- 右侧资源面板 -->
+            <aside class="sidebar-right">
+                <h3>参考资源</h3>
+                <div class="resources-panel" id="resourcesPanel">
+                    <div class="empty-state">
+                        <p>💡 当你提问时，相关的 YC 资源会显示在这里</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
